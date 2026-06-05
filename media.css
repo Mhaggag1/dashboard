@@ -1,0 +1,116 @@
+@media (max-width: 767.98px) {
+  .sidebar {
+    display: none;
+  }
+
+  .main-content {
+    right: 0;
+    width: 100%;
+  }
+
+  .details-section {
+    width: 95%;
+  }
+
+  .balance {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .balance-css {
+    width: 100%;
+    width: 95%;
+  }
+
+  .container {
+    display: contents;
+    width: 100%;
+  }
+
+  .head {
+    width: 95%;
+  }
+
+  .cards {
+    width: 100%;
+  }
+
+  .left-section .account .acc-txt span {
+    display: none;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .nav-container h2 {
+    display: none;
+  }
+  .nav-container p {
+    display: none;
+  }
+
+  .nav-container {
+    overflow-y: scroll;
+  }
+
+  .sidebar {
+    width: 7%;
+    overflow-y: scroll;
+  }
+
+  .logo-img {
+    width: 40px;
+    padding: 10;
+    margin-right: 20px;
+  }
+
+  .logo-img img {
+    width: 16px;
+  }
+
+  .main-content {
+    width: 100%;
+    position: relative;
+    right: 0;
+  }
+
+  .quick-actions button span {
+    display: none;
+  }
+
+  .quick-actions h3 {
+    display: none;
+  }
+
+  .quick-actions button:hover {
+    cursor: pointer;
+  }
+
+  .main-nav ul li p {
+    display: none;
+  }
+
+  .container {
+    direction: ltr;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      'inex recent'
+      'tablle tablle '
+      'tablle tablle'
+      'summary bills'
+      'cards general'
+      'cards general';
+  }
+}
+
+@media (max-width: 575.98px) {
+  .head-content {
+    display: contents;
+  }
+  .container {
+    display: block;
+  }
+}

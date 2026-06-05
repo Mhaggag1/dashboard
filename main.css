@@ -1,0 +1,1142 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  direction: rtl;
+}
+
+body {
+  background-color: #f9fafb;
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* =======NAV LOGO==========*/
+
+.sidebar {
+  background-color: white;
+  width: 19%;
+  position: fixed;
+  right: 0%;
+  top: 0%;
+  height: 100vh;
+  overflow-y: auto;
+  direction: rtl;
+  z-index: 999;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  padding: 24px;
+  flex-direction: column;
+  direction: rtl;
+  min-height: max-content;
+  height: 100vh;
+}
+
+.logo {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.logo-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #3548eb;
+  border-radius: 10px;
+  padding: 15px;
+  width: 50px;
+}
+
+.logo-img img {
+  width: 25px;
+}
+
+.logo-txt {
+  text-align: right;
+}
+
+.logo-txt h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 40px;
+  color: #101828;
+}
+
+.logo-txt p {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #4a5565;
+}
+
+/* =======NAV LINKS======== */
+
+.main-nav ul {
+  list-style: none;
+}
+
+.main-nav ul li {
+  cursor: pointer;
+  padding: 15px 25px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.main-nav ul li:hover {
+  background-color: #f9fafb;
+}
+
+.font-1 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: #1447e6;
+}
+
+.font-2 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: #4a5565;
+}
+
+.bgc-1 {
+  background-color: #f9fafb;
+}
+
+.main-nav ul li span {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  gap: 20px;
+}
+
+.main-nav ul li span img {
+  width: 25px;
+}
+
+/* =========NAV QUICK ACTIONS============== */
+
+.quick-actions button {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  gap: 15px;
+  background-color: white;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  transition: 0.2s;
+}
+
+.quick-actions button:hover {
+  transform: translate(5px);
+  background-color: #f9fafb;
+  border-radius: 10px;
+}
+
+.quick-actions button:hover > span {
+  color: black;
+}
+.quick-actions button img {
+  width: 23px;
+}
+
+.quick-actions button span {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: #4a5565;
+}
+
+.quick-actions button div {
+  background-color: #eeeeee;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inner {
+  padding: 20px 0px;
+}
+
+/* ==========SCROLL CSS (Assisted By Ai to be honest)============== */
+
+.sidebar::-webkit-scrollbar {
+  width: 7px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: #ffffff;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #d9d9d9;
+  border-radius: 10px;
+}
+
+/* ==================================== */
+
+/* ===============MAIN CONTENT============ */
+
+.main-content {
+  position: relative;
+  right: 9.5%;
+  top: 30px;
+}
+.head {
+  width: 75%;
+  margin: auto;
+  background: linear-gradient(to right, #f6f7fe, white, #f6edfe);
+  border: 1px solid #f1f1f1;
+  border-radius: 10px;
+  box-shadow: 1px 1px 5px #cbcaca;
+  padding: 20px;
+}
+
+.head .righ-section div img {
+  width: 22px;
+}
+
+.head .righ-section .head-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #3548eb;
+  border-radius: 10px;
+  padding: 15px;
+  width: 50px;
+}
+
+.head-content {
+  direction: rtl;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.righ-section {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+}
+
+.righ-section h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 40px;
+  color: #101828;
+}
+
+.righ-section p {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #4a5565;
+}
+
+.connected .on {
+  width: 8px;
+  background-color: rgb(109, 177, 109);
+  height: 8px;
+  border-radius: 50%;
+}
+
+.connected {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background-color: #f0fdf4;
+  padding: 5px;
+  border-radius: 10px;
+  border: 1px solid rgb(246, 246, 246);
+}
+
+.connected span {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #008235;
+}
+
+.left-section {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+}
+
+.notify,
+.search {
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 7px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  top: 0;
+  left: 0;
+  transition: 0.2s;
+}
+
+.notify:hover,
+.search:hover {
+  background-color: #f3f4f6;
+}
+
+.notify img {
+  width: 20px;
+  margin: auto;
+}
+
+.notify div {
+  background-color: red;
+  width: 13px;
+  height: 13px;
+  font-size: 10px;
+  text-align: center;
+  color: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 0px;
+  right: 0px;
+}
+
+.search img {
+  width: 20px;
+  margin: auto;
+}
+
+.acc-img img {
+  width: 40px;
+  border-radius: 10px;
+}
+
+.account {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+  padding: 5px 10px;
+  border: 1px solid #e8e8e8;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 1px 1px 7px #e9e9e9;
+  transition: 0.2s;
+}
+
+.account:hover {
+  box-shadow: 1px 5px 3px #e9e9e9;
+}
+
+.account h3 {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #101828;
+}
+
+.acc-txt span {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #6a7282;
+}
+
+/* =============BALANCe =============*/
+
+.balance {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 75%;
+  margin: auto;
+  direction: rtl;
+  margin-top: 30px;
+  gap: 20px;
+}
+
+.balance img {
+  width: 20px;
+}
+
+.balance-css {
+  background-color: white;
+  border: 1px solid #e8e7e7;
+  box-shadow: 0px 0px 4px rgb(208, 208, 208);
+  width: 33%;
+  padding: 35px 30px;
+  border-radius: 10px;
+}
+
+.fs-big {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 40px;
+  color: #101828;
+}
+
+.bl-fs {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #6a7282;
+}
+
+.fn-rd {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #e7000b;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 10px;
+  gap: 3px;
+}
+
+.fn-grn {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #00a63e;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 10px;
+  gap: 3px;
+}
+
+/* ============DETAILS CNTNt =========== */
+
+.container {
+  direction: ltr;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr;
+  gap: 17px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    'tablle tablle recent'
+    'tablle tablle bills'
+    'cards inex general'
+    'cards summary general';
+}
+
+/* كروت الفيزا */
+
+.cards {
+  grid-area: cards;
+  background-color: #fff;
+  box-shadow: 0px 0px 5px #c0c0c0;
+  padding: 15px;
+  border-radius: 10px;
+  position: relative;
+  top: 0;
+  left: 0;
+}
+
+.cards .cards-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cards-head a {
+  text-decoration: none;
+  color: rgb(101, 101, 101);
+  transition: 0.2s;
+}
+
+.cards-head a:hover {
+  color: black;
+}
+
+.card-1-face {
+  background-color: rgb(6, 6, 171);
+  width: 100%;
+  margin: auto;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.visa-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.visa {
+  width: 40px;
+}
+
+.visa img {
+  width: 100%;
+  margin: auto;
+}
+
+.square-in {
+  width: 20px;
+  height: 15px;
+  background-color: rgba(210, 210, 210, 0.3);
+  border-radius: 2px;
+}
+
+.square-out {
+  width: 50px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(225, 226, 227, 0.3);
+  border-radius: 5px;
+}
+
+.visa-body p {
+  direction: ltr;
+  text-align: right;
+  color: white;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.visa-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.visa-bottom p {
+  font-size: 14px;
+}
+
+.card-1-back {
+  position: absolute;
+  top: 0%;
+  right: 0%;
+  background-color: #050505;
+  width: 100%;
+  margin: auto;
+  border-radius: 10px;
+  padding: 20px;
+  height: 100%;
+}
+
+.card-1 {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform ease-in 0.3s;
+}
+
+.card-1:hover {
+  transform: rotateY(180deg);
+}
+
+.card-1-face,
+.card-1-back {
+  backface-visibility: hidden;
+}
+
+.card-1-back {
+  transform: rotateY(180deg);
+}
+
+.back-head {
+  height: 30px;
+  width: 100%;
+  background: linear-gradient(to right, #202020, #3a3a3a);
+}
+
+.card-1-back h5 {
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 15px;
+  color: rgba(255, 255, 255, 0.48);
+}
+
+.back-tape {
+  height: 25px;
+  width: 100%;
+  background-color: #c5c3c3;
+}
+
+.intape {
+  background: linear-gradient(to right, #c5c3c3, #a8a8a8);
+}
+
+.card-2-c {
+  background-color: #da2e2e;
+}
+
+.card-3-c {
+  background-color: #4545f9;
+}
+
+.c-green {
+  color: green;
+}
+/* نهاية كروت الفيزا */
+
+/* ========بداية الجدول ================== */
+
+.tablle {
+  grid-area: tablle;
+  background-color: #fff;
+  box-shadow: 0px 0px 5px #c0c0c0;
+  padding: 15px;
+  border-radius: 10px;
+  position: relative;
+  top: 0;
+}
+
+.table-txt {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  direction: rtl;
+}
+
+.table-txt h4 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  color: #101828;
+}
+
+.table-txt a {
+  text-decoration: none;
+  color: #8b8a8a;
+  transition: 0.2s;
+}
+
+.table-txt a:hover {
+  color: black;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+tbody tr:not(:last-child) {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+tbody td {
+  padding: 12px 0px;
+}
+
+thead td {
+  padding: 15px 0px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.flex-prof {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 15px;
+}
+
+.flex-categ {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 3px;
+  background-color: #c1fac1;
+  border-radius: 15px;
+  width: 35%;
+  padding: 3px 5px;
+  font-size: 12px;
+}
+
+.stat {
+  background-color: #c1fac1;
+  font-size: 12px;
+  font-weight: 500;
+  color: #026630;
+  width: 8%;
+  text-align: center;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.icon-width {
+  width: 20px;
+}
+
+.td-width {
+  width: 30%;
+}
+
+.img-size {
+  width: 40px;
+  border-radius: 50%;
+}
+
+.bg-size {
+  width: 40px;
+  border-radius: 50%;
+  background-color: rgb(252, 182, 182);
+  padding: 10px;
+}
+
+.bgc-orange {
+  background-color: #ffd17b;
+}
+
+.bgc-blue {
+  background-color: #9797f8;
+}
+
+.date-css {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #4a5565;
+}
+
+.thead-css {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #364153;
+}
+
+.td-2-width {
+  width: 12%;
+}
+/* =========نهاية الجدول=================== */
+
+/* =========نظرة عامة على الميزانية============= */
+.general {
+  grid-area: general;
+  background-color: #fff;
+  box-shadow: 0px 0px 5px #c0c0c0;
+  padding: 15px;
+  border-radius: 10px;
+  position: relative;
+  top: 0;
+}
+
+.total-details {
+  background-color: #eef4ff;
+  padding: 25px 20px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.total-details .total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.total-details .used {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.used-bar {
+  width: 100%;
+  background-color: rgb(191, 191, 191);
+  height: 6px;
+  border-radius: 10px;
+}
+
+.used-bar .bar {
+  width: 82.5%;
+  height: 6px;
+  background-color: rgb(108, 108, 244);
+  border-radius: 10px;
+}
+
+.detail-1 {
+  padding: 20px 15px;
+  background-color: #eef4ff;
+  border-radius: 10px;
+  margin-top: 20px;
+  transition: 0.2s;
+}
+
+.detail-1:hover {
+  box-shadow: 0px 1px 6px gray;
+}
+
+.detail-1 .det {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.enter-bar {
+  width: 100%;
+  background-color: #bfbfbf;
+  height: 6px;
+  border-radius: 10px;
+}
+
+.inner-enter-bar {
+  width: 50%;
+  height: 6px;
+  background-color: #e98538;
+  border-radius: 10px;
+}
+
+.details-section {
+  width: 75%;
+  margin: auto;
+  margin-top: 30px;
+}
+
+/* =========نهاية النظرة العامة============== */
+
+/* ========الانشطة الحديثه =========== */
+
+.activity .actvt .actvty-head div .card-add {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: oklch(0.446 0.03 256.802);
+}
+
+.recent {
+  grid-area: recent;
+  background-color: #fff;
+  box-shadow: 0px 0px 5px #c0c0c0;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.recent .actvty-head img {
+  width: 30px;
+}
+
+.recent .activity {
+  background-color: #eef4ff;
+  padding: 10px;
+  border-radius: 10px;
+  border-left: 5px solid #9191ff;
+  margin-top: 20px;
+}
+.recent .actvt {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.recent .actvty-head {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 20px;
+}
+.recent .actvty-head p {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  color: #101828;
+}
+
+.txt-blue {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  color: oklch(0.546 0.245 262.881);
+}
+
+.p-txt {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #6a7282;
+}
+
+.all {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.all a {
+  text-decoration: none;
+  color: #5050f3;
+  transition: 0.2s;
+}
+.all a:hover {
+  color: blue;
+}
+
+/* =========نهاية الانشطة الحديثة ========== */
+
+/* ============بداية الفواتير============== */
+.bills {
+  grid-area: bills;
+  background-color: #fff;
+  box-shadow: 0px 0px 5px #c0c0c0;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.txt-large {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 36px;
+  color: #101828;
+}
+
+.txt-small {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #6a7282;
+}
+
+.bills-grid {
+  display: grid;
+  margin-top: 20px;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  grid-auto-rows: 1fr;
+  gap: 9px 14px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    'electricity wifi'
+    'netflix phone';
+}
+
+.electricity {
+  grid-area: electricity;
+  background-color: #f9fafb;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.electricity div {
+  width: 30px;
+  padding: 5px;
+  background-color: rgb(243, 222, 129);
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.electricity div img {
+  width: 100%;
+}
+
+.wifi {
+  grid-area: wifi;
+  background-color: #f9fafb;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.wifi div {
+  width: 30px;
+  padding: 5px;
+  background-color: rgb(187, 220, 253);
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wifi div img {
+  width: 100%;
+}
+
+.netflix {
+  grid-area: netflix;
+  background-color: #f9fafb;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.netflix div {
+  width: 30px;
+  padding: 5px;
+  background-color: rgb(253, 213, 187);
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.netflix div img {
+  width: 100%;
+}
+
+.phone {
+  grid-area: phone;
+  background-color: #f9fafb;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.phone div {
+  width: 30px;
+  padding: 5px;
+  background-color: rgb(217, 253, 187);
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.phone div img {
+  width: 100%;
+}
+
+/* ===============نهاية الفواتير================ */
+
+/* بداية المصروفات والدخل */
+.inex {
+  grid-area: inex;
+  background-color: #fff;
+  box-shadow: 0px 0px 5px #c0c0c0;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.bars-head {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.bars-head .inc {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+.bars-head .inc div {
+  width: 10px;
+  height: 10px;
+  background-color: green;
+}
+
+.bars-head .exp {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.bars-head .exp div {
+  width: 10px;
+  height: 10px;
+  background-color: red;
+}
+
+.bars {
+  display: flex;
+  justify-content: space-around;
+}
+
+.week-1 div {
+  display: flex;
+  justify-content: center;
+  align-items: last baseline;
+  gap: 3px;
+  margin-top: 50px;
+}
+.bar-1 {
+  width: 20px;
+  height: 100px;
+  background-color: green;
+}
+
+.bar-2 {
+  width: 20px;
+  height: 40px;
+  background-color: red;
+}
+/* نهاية المصروفات والدخل */
+
+/* بداية التلخيص */
+
+.summary {
+  grid-area: summary;
+  background-color: #fff;
+  box-shadow: 0px 0px 5px #c0c0c0;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.summary .summ-acc {
+  background-color: #f6f6f6;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.summlef span {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: oklch(0.21 0.034 264.665);
+}
+
+.summary .summ-acc .summ-head {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+}
+
+.summary .summ-acc .summ-head div img {
+  width: 30px;
+}
+
+/* نهاية التلخيص */
